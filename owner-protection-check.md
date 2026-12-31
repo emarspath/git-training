@@ -1,0 +1,1 @@
+# Owner protection verification
